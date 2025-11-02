@@ -1,0 +1,14 @@
+D:\work\dotNET\QQPicCleaner\bin\Debug\net9.0-windows\QQPicCleaner.exe
+D:\work\dotNET\QQPicCleaner\bin\Debug\net9.0-windows\QQPicCleaner.deps.json
+D:\work\dotNET\QQPicCleaner\bin\Debug\net9.0-windows\QQPicCleaner.runtimeconfig.json
+D:\work\dotNET\QQPicCleaner\bin\Debug\net9.0-windows\QQPicCleaner.dll
+D:\work\dotNET\QQPicCleaner\bin\Debug\net9.0-windows\QQPicCleaner.pdb
+D:\work\dotNET\QQPicCleaner\obj\Debug\net9.0-windows\QQPicCleaner.GeneratedMSBuildEditorConfig.editorconfig
+D:\work\dotNET\QQPicCleaner\obj\Debug\net9.0-windows\QQPicCleaner.AssemblyInfoInputs.cache
+D:\work\dotNET\QQPicCleaner\obj\Debug\net9.0-windows\QQPicCleaner.AssemblyInfo.cs
+D:\work\dotNET\QQPicCleaner\obj\Debug\net9.0-windows\QQPicCleaner.csproj.CoreCompileInputs.cache
+D:\work\dotNET\QQPicCleaner\obj\Debug\net9.0-windows\QQPicCleaner.dll
+D:\work\dotNET\QQPicCleaner\obj\Debug\net9.0-windows\refint\QQPicCleaner.dll
+D:\work\dotNET\QQPicCleaner\obj\Debug\net9.0-windows\QQPicCleaner.pdb
+D:\work\dotNET\QQPicCleaner\obj\Debug\net9.0-windows\QQPicCleaner.genruntimeconfig.cache
+D:\work\dotNET\QQPicCleaner\obj\Debug\net9.0-windows\ref\QQPicCleaner.dll
